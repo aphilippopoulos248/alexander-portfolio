@@ -4,6 +4,8 @@ import project3_img from '../assets/jurassic-world-hub.png'
 import project4_img from '../assets/ImpishousDarkness.png'
 import project5_img from '../assets/AnimalSimulator.png'
 import project6_img from '../assets/ChurnRateAnalyzer.png'
+import project7_img from '../assets/Lunyx.jpg'
+import project8_img from '../assets/Whispcord.png'
 
 const mywork_data = [
     {
@@ -11,6 +13,18 @@ const mywork_data = [
         w_name:"Unbroken Dynasty",
         w_img:project1_img,
         w_link:"https://falcoder248.itch.io/unbroken-dynasty"
+    },
+    {
+        w_no:7,
+        w_name:"Lunyx",
+        w_img:project7_img,
+        w_link:"https://project-lunyx.vercel.app/"
+    },
+    {
+        w_no:8,
+        w_name:"Whispcord",
+        w_img:project8_img,
+        w_link:"https://github.com/aphilippopoulos248/WhispCord"
     },
     {
         w_no:2,

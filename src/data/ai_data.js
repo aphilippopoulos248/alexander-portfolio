@@ -3,6 +3,7 @@ import project2_img from '../assets/bob.png'
 import project3_img from '../assets/sgt-captcha.png'
 import project4_img from '../assets/PokeNet.jpg'
 import project5_img from '../assets/ChurnRateAnalyzer.png'
+import project6_img from '../assets/Whispcord.png'
 
 const AI_Data = [
     {
@@ -34,6 +35,12 @@ const AI_Data = [
         a_name:"Churn Rate Analyzer",
         a_img:project5_img,
         a_link:"https://github.com/aphilippopoulos248/ChurnRateAnalyzer"
+    },
+    {
+        a_no:6,
+        a_name:"Whispcord",
+        a_img:project6_img,
+        a_link:"https://github.com/aphilippopoulos248/WhispCord"
     }
 ]
  
