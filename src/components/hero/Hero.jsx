@@ -36,11 +36,11 @@ const Hero = () => {
           <TypeAnimation
             sequence={[
               1000,
-              "Game Developer",
+              "Software Developer",
               3000,
-              "Web Developer",
+              "AI Developer",
               3000,
-              "Mobile Developer",
+              "Web & Mobile Developer",
               2000,
             ]}
             wrapper="span"

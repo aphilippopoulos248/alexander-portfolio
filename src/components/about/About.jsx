@@ -37,36 +37,45 @@ const About = () => {
               {/* <p>Ever since I was 5 years old, I loved playing video games. My first games I played were mobile games on my iPad. I then developed a love for computer games and console games.</p>
               <p>When I was 13, I got my very first phone. It was a samsung galaxy, and I fell in love with it. I enjoyed listening to music and watching YouTube videos on my phone. I began to realize how precious our mobile devices can really be.</p>
               <p>I realized that my new found passion for technology was what led me to following the path to creating digital media. I learned a variety of programming languages, libraries, and softwares that helped me on my developer journey. If I learned anything, its that you never stop learning.</p> */}
-              <p>My journey in development began at the age of 20, when I applied to college for Computer Programming and Analysis.</p>
-              <p>My first programming language was C#, and it quickly became one of my favorite languages to code in. I used C# to make a variety of software applications, primarily games. I made my first game with the .Net framework MonoGame, and eventually with Unity. I later learned C++ to make games with Unreal Engine.</p>
-              <p>As I continued to learn programming, I learned how to make websites with HTML, CSS, and JavaScript. I quickly picked up on frameworks such as React, Angular, and ASP.Net. I utilized databases such as MongoDB, MySQL, and SQL Server Management Studio for managing data and authentication.</p>
-              <p>I eventually learned how to make mobile apps with Java, using Android Studio. I utilized FireBase for authenticating users and storing data, and I connected REST APIs from external databases to my applications.</p>
-              <p>My ambition to improve and expand my skills in development continues to grow. If I learned anything, its that you never stop learning.</p>
+              <p>I'm a software and AI developer, currently completing an AI graduate certificate at Seneca Polytechnic. I build full-stack applications and apply machine learning in Python, with a focus on AI-powered automation and LLM tooling.</p>
+              <p>My journey in development began at the age of 20, when I applied to college for Computer Programming and Analysis. I learned how to make websites with HTML, CSS, and JavaScript, and quickly picked up on frameworks such as React, Angular, and ASP.Net. I utilized databases such as MongoDB, MySQL, and SQL Server Management Studio for managing data and authentication.</p>
+              <p>I also learned how to make mobile apps with Java, using Android Studio, with FireBase for authentication and storage and REST APIs for external data. I later worked as a Mobile Application Developer at a healthcare clinic, building React features for a patient screening app backed by Supabase and PostgreSQL.</p>
+              <p>Games are one of the ways I put these skills into practice. Building them in C# with MonoGame and Unity, and in C++ with Unreal Engine, has strengthened my work in software architecture, real-time simulation, and AI behaviour.</p>
+              <p>My ambition to improve and expand my skills in development continues to grow. If I learned anything, it's that you never stop learning.</p>
             </div>
             <div className="about-skills" data-aos="fade-up" data-aos-delay="900">
               <div className="about-skill">
-                <img src={cpp} alt="" />
-              </div>
-              <div className="about-skill">
-                <img src={cs} alt="" />
-              </div>
-              <div className="about-skill">
-                <img src={java} alt="" />
-              </div>
-              <div className="about-skill">
                 <img src={python} alt="" />
+              </div>
+              <div className="about-skill">
+                <img src={typescript} alt="" />
               </div>
               <div className="about-skill">
                 <img src={javascript} alt="" />
               </div>
               <div className="about-skill">
-                <img src={typescript} alt="" />
+                <img src={react} alt="" />
+              </div>
+              <div className="about-skill">
+                <img src={java} alt="" />
+              </div>
+              <div className="about-skill">
+                <img src={dotNetCore} alt="" />
+              </div>
+              <div className="about-skill">
+                <img src={cs} alt="" />
+              </div>
+              <div className="about-skill">
+                <img src={cpp} alt="" />
               </div>
               <div className="about-skill">
                 <img src={html} alt="" />
               </div>
               <div className="about-skill">
                 <img src={css} alt="" />
+              </div>
+              <div className="about-skill">
+                <img src={android} alt="" />
               </div>
               <div className="about-skill">
                 <img src={unity} alt="" />
@@ -76,15 +85,6 @@ const About = () => {
               </div>
               <div className="about-skill">
                 <img src={blender} alt="" />
-              </div>
-              <div className="about-skill">
-                <img src={react} alt="" />
-              </div>
-              <div className="about-skill">
-                <img src={dotNetCore} alt="" />
-              </div>
-              <div className="about-skill">
-                <img src={android} alt="" />
               </div>
             </div>
           </div>

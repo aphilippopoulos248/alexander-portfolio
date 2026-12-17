@@ -15,47 +15,47 @@ const mywork_data = [
         w_link:"https://falcoder248.itch.io/unbroken-dynasty"
     },
     {
-        w_no:7,
-        w_name:"Lunyx",
-        w_img:project7_img,
-        w_link:"https://project-lunyx.vercel.app/"
-    },
-    {
-        w_no:8,
+        w_no:2,
         w_name:"Whispcord",
         w_img:project8_img,
         w_link:"https://github.com/aphilippopoulos248/WhispCord"
     },
     {
-        w_no:2,
+        w_no:3,
+        w_name:"Lunyx",
+        w_img:project7_img,
+        w_link:"https://project-lunyx.vercel.app/"
+    },
+    {
+        w_no:4,
+        w_name:"Churn Rate Analyzer",
+        w_img:project6_img,
+        w_link:"https://github.com/aphilippopoulos248/ChurnRateAnalyzer"
+    },
+    {
+        w_no:5,
         w_name:"PokeNet",
         w_img:project2_img,
         w_link:"https://github.com/aphilippopoulos248/PokeNet"
     },
     {
-        w_no:3,
+        w_no:6,
         w_name:"Jurassic World Hub",
         w_img:project3_img,
         w_link:"https://github.com/aphilippopoulos248/JurassicWorldWebsite"
     },
     {
-        w_no:4,
+        w_no:7,
         w_name:"Impishous Darkness",
         w_img:project4_img,
         w_link:"https://songsword-studios.itch.io/impishous-darkness"
     },
     {
-        w_no:5,
+        w_no:8,
         w_name:"Animal Simulator",
         w_img:project5_img,
         w_link:"https://aphilippopoulos248.itch.io/animal-simulator"
-    },
-    {
-        w_no:6,
-        w_name:"Churn Rate Analyzer",
-        w_img:project6_img,
-        w_link:"https://github.com/aphilippopoulos248/ChurnRateAnalyzer"
-    },
+    }
 ]
  
 export default mywork_data;
