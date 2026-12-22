@@ -12,7 +12,7 @@ const mywork_data = [
         w_no:1,
         w_name:"Unbroken Dynasty",
         w_img:project1_img,
-        w_link:"https://falcoder248.itch.io/unbroken-dynasty"
+        w_link:"https://aetheldev.itch.io/unbroken-dynasty"
     },
     {
         w_no:2,
@@ -54,7 +54,7 @@ const mywork_data = [
         w_no:8,
         w_name:"Animal Simulator",
         w_img:project5_img,
-        w_link:"https://aphilippopoulos248.itch.io/animal-simulator"
+        w_link:"https://aetheldev.itch.io/animal-simulator"
     }
 ]
  

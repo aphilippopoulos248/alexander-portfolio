@@ -12,25 +12,25 @@ const Games_Data = [
         g_no:1,
         g_name:"Turbo Speed",
         g_img:project1_img,
-        g_link:"https://aphilippopoulos248.itch.io/turbospeed"
+        g_link:"https://aetheldev.itch.io/turbospeed"
     },
     {
         g_no:2,
         g_name:"SunnyLand",
         g_img:project2_img,
-        g_link:"https://aphilippopoulos248.itch.io/sunnyland-10"
+        g_link:"https://aetheldev.itch.io/sunnyland-10"
     },
     {
         g_no:3,
         g_name:"Grimwood Manor",
         g_img:project3_img,
-        g_link:"https://aphilippopoulos248.itch.io/grimwood-manor"
+        g_link:"https://aetheldev.itch.io/grimwood-manor"
     },
     {
         g_no:4,
         g_name:"Animal Simulator",
         g_img:project4_img,
-        g_link:"https://aphilippopoulos248.itch.io/animal-simulator"
+        g_link:"https://aetheldev.itch.io/animal-simulator"
     },
     {
         g_no:5,
@@ -42,7 +42,7 @@ const Games_Data = [
         g_no:6,
         g_name:"Unbroken Dynasty",
         g_img:project7_img,
-        g_link:"https://falcoder248.itch.io/unbroken-dynasty"
+        g_link:"https://aetheldev.itch.io/unbroken-dynasty"
     },
     {
         g_no:7,
