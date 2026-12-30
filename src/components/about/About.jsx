@@ -42,6 +42,10 @@ const About = () => {
               <p>I also learned how to make mobile apps with Java, using Android Studio, with FireBase for authentication and storage and REST APIs for external data. I later worked as a Mobile Application Developer at a healthcare clinic, building React features for a patient screening app backed by Supabase and PostgreSQL.</p>
               <p>Games are one of the ways I put these skills into practice. Building them in C# with MonoGame and Unity, and in C++ with Unreal Engine, has strengthened my work in software architecture, real-time simulation, and AI behaviour.</p>
               <p>My ambition to improve and expand my skills in development continues to grow. If I learned anything, it's that you never stop learning.</p>
+              <p className="about-cert">
+                <strong>AWS Certified AI Practitioner</strong>, Amazon Web Services, Dec 2026.{' '}
+                <a href="https://www.credly.com/badges/441994c0-9239-441e-90f7-2ec5ce81d6ba/public_url" target="_blank" rel="noopener noreferrer">View credential</a>
+              </p>
             </div>
             <div className="about-skills" data-aos="fade-up" data-aos-delay="900">
               <div className="about-skill">

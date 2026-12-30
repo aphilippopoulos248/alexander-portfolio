@@ -44,6 +44,11 @@
     font-size: calc-rem(20);
     font-weight: 400;
 }
+.about-cert a{
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: calc-rem(4);
+}
 .about-skills{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
